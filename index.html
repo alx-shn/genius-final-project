@@ -266,9 +266,94 @@
             Our experts will take care of your friend
           </h2>
           <p class="contact-text">Fill out the form so we can contact you!</p>
-          <form class="contact-form">Контактна форма</form>
+          <form class="contact-form" name="contact-form" autocomplete="on">
+            <div class="contact-group">
+              <label class="contact-label visually-hidden" for="user-name"
+                >Your name</label
+              >
+
+              <input
+                class="contact-input"
+                type="text"
+                id="user-name"
+                name="user-name"
+                placeholder="Your name"
+                required
+              />
+
+              <svg class="contact-icon" width="32" height="32">
+                <use href="./images/icons.svg#icon-user"></use>
+              </svg>
+            </div>
+
+            <div class="contact-group">
+              <label class="contact-label visually-hidden" for="Pet-name"
+                >Pet name</label
+              >
+
+              <input
+                class="contact-input"
+                type="text"
+                id="pet-name"
+                name="pet-name"
+                placeholder="Pet name"
+                required
+              />
+
+              <svg class="contact-icon" width="32" height="32">
+                <use href="./images/icons.svg#icon-pet"></use>
+              </svg>
+            </div>
+
+            <div class="contact-group">
+              <label class="contact-label visually-hidden" for="user-tel"
+                >Your phone</label
+              >
+
+              <input
+                class="contact-input"
+                type="tel"
+                id="phone"
+                name="user-tel"
+                placeholder="Your phone"
+                required
+              />
+              <svg class="contact-icon" width="32" height="32">
+                <use href="./images/icons.svg#icon-phone"></use>
+              </svg>
+            </div>
+            <div class="contact-group">
+              <label class="contact-label visually-hidden" for="user-tel"
+                >Your phone</label
+              >
+              <input
+                class="contact-input"
+                type="email"
+                id="user-email"
+                name="user-email"
+                placeholder="Your email"
+                required
+              />
+
+              <svg class="contact-icon" width="32" height="32">
+                <use href="./images/icons.svg#icon-mail"></use>
+              </svg>
+            </div>
+          </form>
           <button class="button" type="submit">Contact us</button>
-          <!-- Чекбокс -->
+
+          <div class="contact-checkbox">
+            <input
+              class="input-checkbox visually-hidden"
+              type="checkbox"
+              id="term-conditions"
+              name="term-conditions"
+              required
+            />
+            <label class="label-checkbox" for="term-conditions"
+              >I agree to the privacy policy</label
+            >
+          </div>
         </div>
       </section>
     </main>
