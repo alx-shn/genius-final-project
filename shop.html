@@ -45,7 +45,7 @@
     <main>
       <div class="container">
         <section class="hero-section-shop">
-          <h1 class="hero-title-git add shop.html css/styles.cssshop">Nutrition</h1>
+          <h1 class="hero-title-shop">Nutrition</h1>
 
           <div class="shop-wrapper">
             <p class="shop-sorting">Sorting:</p>
@@ -62,143 +62,347 @@
       </div>
       <div class="container">
         <section>
-          <h2>Catalog</h2>
-          <ul>
-            <li>
-              <article>
-                <a href="">
-                  <img
-                    src="./images/product-1.png"
-                    alt="Сухий корм для собак індичка та ягнятина"
-                /></a>
-                <p>Vendor code: 37875</p>
-                <!-- іконки зірочок 4 жовті та 1 ні -->
-                <h3>
-                  Dry food for dogs of average breeds Savory 3 kg (turkey and
-                  lamb)
-                </h3>
-                <span>136.00$</span>
-                <s>320.43$</s>
-                <button>buy</button>
-              </article>
-            </li>
-            <li>
-              <article>
-                <a href=""
-                  ><img
-                    src="./images/product-2.png"
-                    alt="Сухий корм для собак ягнятина"
-                /></a>
-                <p>Vendor code: 34905</p>
-                <!-- іконки зірочок 5 жовті -->
-                <h3>Dry food for dogs of small breeds Savory 3 kg (lamb)</h3>
-                <span>140.00$</span>
-                <s>320.43$</s>
-                <button>buy</button>
-              </article>
-            </li>
-            <li>
-              <article>
-                <a href="">
-                  <img
-                    src="./images/product-3.png"
-                    alt="Сухий корм для собак кролик і качка"
-                /></a>
-                <p>Vendor code: 00027</p>
-                <!-- іконки зірочок 5 жовті -->
-                <h3>
-                  Dry food for dogs of all breeds Savory 3 kg (rabbit and duck)
-                </h3>
-                <span>136.00$</span>
-                <s>320.43$</s>
-                <button>buy</button>
-              </article>
-            </li>
-            <li>
-              <article>
-                <a href=""
-                  ><img
-                    src="./images/product-3.png"
-                    alt="Сухий корм для собак індичка та ягнятина"
-                /></a>
-                <p>Vendor code: 00028</p>
-                <!-- іконки зірочок 5 жовті -->
-                <h3>
-                  Dry food for dogs of all breeds Savory 5 kg (rabbit and duck)
-                </h3>
-                <span>346.00$</span>
-                <s>450.43$</s>
-                <button>buy</button>
-              </article>
-            </li>
-            <li>
-              <article>
-                <a href=""
-                  ><img
-                    src="./images/product-2.png"
-                    alt="Сухий корм для собак ягнятина"
-                /></a>
-                <p>Vendor code: 34905</p>
-                <!-- іконки зірочок 5 жовті -->
-                <h3>Dry food for dogs of small breeds Savory 3 kg (lamb)</h3>
-                <span>140.00$</span>
-                <s>320.43$</s>
-                <button>buy</button>
-              </article>
-            </li>
-            <li>
-              <article>
-                <a href="">
-                  <img
-                    src="./images/product-1.png"
-                    alt="Сухий корм для собак індичка та ягнятина"
-                /></a>
-                <p>Vendor code: 37875</p>
-                <!-- іконки зірочок 4 жовті та 1 ні -->
-                <h3>
-                  Dry food for dogs of average breeds Savory 3 kg (turkey and
-                  lamb)
-                </h3>
-                <span>136.00$</span>
-                <s>320.43$</s>
-                <button>buy</button>
-              </article>
-            </li>
-            <li>
-              <article>
-                <a href="">
-                  <img
-                    src="./images/product-3.png"
-                    alt="Сухий корм для собак кролик і качка"
-                /></a>
-                <p>Vendor code: 00027</p>
-                <!-- іконки зірочок 5 жовті -->
-                <h3>
-                  Dry food for dogs of all breeds Savory 3 kg (rabbit and duck)
-                </h3>
-                <span>136.00$</span>
-                <s>320.43$</s>
-                <button>buy</button>
-              </article>
-            </li>
-            <li>
-              <article>
-                <a href=""
-                  ><img
-                    src="./images/product-3.png"
-                    alt="Сухий корм для собак індичка та ягнятина"
-                /></a>
-                <p>Vendor code: 00028</p>
-                <!-- іконки зірочок 5 жовті -->
-                <h3>
-                  Dry food for dogs of all breeds Savory 5 kg (rabbit and duck)
-                </h3>
-                <span>346.00$</span>
-                <s>450.43$</s>
-                <button>buy</button>
-              </article>
-            </li>
-          </ul>
+          <div class="catalog-section">
+            <h2 class="visually-hidden">Catalog</h2>
+            <ul class="catalog-list">
+              <li>
+                <article>
+                  <a href="">
+                    <img
+                      class="product-card"
+                      src="./images/product-1.png"
+                      alt="Сухий корм для собак індичка та ягнятина"
+                  /></a>
+
+                  <div class="product-card-meta">
+                    <p class="product-card-code">Vendor code: 37875</p>
+
+                    <div class="product-card-rating">
+                      <svg width="16" height="16">
+                        <use href="./images/icons.svg#icon-star"></use>
+                      </svg>
+                      <svg width="16" height="16">
+                        <use href="./images/icons.svg#icon-star"></use>
+                      </svg>
+                      <svg width="16" height="16">
+                        <use href="./images/icons.svg#icon-star"></use>
+                      </svg>
+                      <svg width="16" height="16">
+                        <use href="./images/icons.svg#icon-star"></use>
+                      </svg>
+                      <svg width="16" height="16">
+                        <use href="./images/icons.svg#icon-star"></use>
+                      </svg>
+                    </div>
+                  </div>
+
+                  <h3 class="product-card-title">
+                    Dry food for dogs of average breeds Savory 3 kg (turkey and
+                    lamb)
+                  </h3>
+                  <div class="product-card-prices">
+                    <span class="product-card-price">136.00$</span>
+                    <s class="product-card-old-price">320.43$</s>
+                  </div>
+                  <button>buy</button>
+                </article>
+              </li>
+              <li>
+                <article>
+                  <a href=""
+                    ><img
+                      class="product-card"
+                      src="./images/product-2.png"
+                      alt="Сухий корм для собак ягнятина"
+                  /></a>
+
+                  <div class="product-card-meta">
+                    <p class="product-card-code">Vendor code: 34905</p>
+
+                    <div class="product-card-rating">
+                      <svg width="16" height="16">
+                        <use href="./images/icons.svg#icon-star"></use>
+                      </svg>
+                      <svg width="16" height="16">
+                        <use href="./images/icons.svg#icon-star"></use>
+                      </svg>
+                      <svg width="16" height="16">
+                        <use href="./images/icons.svg#icon-star"></use>
+                      </svg>
+                      <svg width="16" height="16">
+                        <use href="./images/icons.svg#icon-star"></use>
+                      </svg>
+                      <svg width="16" height="16">
+                        <use href="./images/icons.svg#icon-star"></use>
+                      </svg>
+                    </div>
+                  </div>
+
+                  <h3 class="product-card-title">
+                    Dry food for dogs of small breeds Savory 3 kg (lamb)
+                  </h3>
+                  <div class="product-card-prices">
+                    <span class="product-card-price">140.00$</span>
+                    <s class="product-card-old-price">320.43$</s>
+                  </div>
+
+                  <button>buy</button>
+                </article>
+              </li>
+              <li>
+                <article>
+                  <a href="">
+                    <img
+                      class="product-card"
+                      src="./images/product-3.png"
+                      alt="Сухий корм для собак кролик і качка"
+                  /></a>
+
+                  <div class="product-card-meta">
+                    <p class="product-card-code">Vendor code: 00027</p>
+
+                    <div class="product-card-rating">
+                      <svg width="16" height="16">
+                        <use href="./images/icons.svg#icon-star"></use>
+                      </svg>
+                      <svg width="16" height="16">
+                        <use href="./images/icons.svg#icon-star"></use>
+                      </svg>
+                      <svg width="16" height="16">
+                        <use href="./images/icons.svg#icon-star"></use>
+                      </svg>
+                      <svg width="16" height="16">
+                        <use href="./images/icons.svg#icon-star"></use>
+                      </svg>
+                      <svg width="16" height="16">
+                        <use href="./images/icons.svg#icon-star"></use>
+                      </svg>
+                    </div>
+                  </div>
+
+                  <h3 class="product-card-title">
+                    Dry food for dogs of all breeds Savory 3 kg (rabbit and
+                    duck)
+                  </h3>
+                  <div class="product-card-prices">
+                    <span class="product-card-price">136.00$</span>
+                    <s class="product-card-old-price">320.43$</s>
+                  </div>
+                  <button>buy</button>
+                </article>
+              </li>
+              <li>
+                <article>
+                  <a href=""
+                    ><img
+                      class="product-card"
+                      src="./images/product-3.png"
+                      alt="Сухий корм для собак індичка та ягнятина"
+                  /></a>
+
+                  <div class="product-card-meta">
+                    <p class="product-card-code">Vendor code: 00028</p>
+
+                    <div class="product-card-rating">
+                      <svg width="16" height="16">
+                        <use href="./images/icons.svg#icon-star"></use>
+                      </svg>
+                      <svg width="16" height="16">
+                        <use href="./images/icons.svg#icon-star"></use>
+                      </svg>
+                      <svg width="16" height="16">
+                        <use href="./images/icons.svg#icon-star"></use>
+                      </svg>
+                      <svg width="16" height="16">
+                        <use href="./images/icons.svg#icon-star"></use>
+                      </svg>
+                      <svg width="16" height="16">
+                        <use href="./images/icons.svg#icon-star"></use>
+                      </svg>
+                    </div>
+                  </div>
+
+                  <h3 class="product-card-title">
+                    Dry food for dogs of all breeds Savory 5 kg (rabbit and
+                    duck)
+                  </h3>
+                  <div class="product-card-prices">
+                    <span class="product-card-price">346.00$</span>
+                    <s class="product-card-old-price">450.43$</s>
+                  </div>
+                  <button>buy</button>
+                </article>
+              </li>
+              <li>
+                <article>
+                  <a href=""
+                    ><img
+                      class="product-card"
+                      src="./images/product-2.png"
+                      alt="Сухий корм для собак ягнятина"
+                  /></a>
+
+                  <div class="product-card-meta">
+                    <p class="product-card-code">Vendor code: 34905</p>
+
+                    <div class="product-card-rating">
+                      <svg width="16" height="16">
+                        <use href="./images/icons.svg#icon-star"></use>
+                      </svg>
+                      <svg width="16" height="16">
+                        <use href="./images/icons.svg#icon-star"></use>
+                      </svg>
+                      <svg width="16" height="16">
+                        <use href="./images/icons.svg#icon-star"></use>
+                      </svg>
+                      <svg width="16" height="16">
+                        <use href="./images/icons.svg#icon-star"></use>
+                      </svg>
+                      <svg width="16" height="16">
+                        <use href="./images/icons.svg#icon-star"></use>
+                      </svg>
+                    </div>
+                  </div>
+
+                  <h3 class="product-card-title">
+                    Dry food for dogs of small breeds Savory 3 kg (lamb)
+                  </h3>
+                  <div class="product-card-prices">
+                    <span class="product-card-price">140.00$</span>
+                    <s class="product-card-old-price">320.43$</s>
+                  </div>
+
+                  <button>buy</button>
+                </article>
+              </li>
+              <li>
+                <article>
+                  <a href="">
+                    <img
+                      class="product-card"
+                      src="./images/product-1.png"
+                      alt="Сухий корм для собак індичка та ягнятина"
+                  /></a>
+
+                  <div class="product-card-meta">
+                    <p class="product-card-code">Vendor code: 37875</p>
+
+                    <div class="product-card-rating">
+                      <svg width="16" height="16">
+                        <use href="./images/icons.svg#icon-star"></use>
+                      </svg>
+                      <svg width="16" height="16">
+                        <use href="./images/icons.svg#icon-star"></use>
+                      </svg>
+                      <svg width="16" height="16">
+                        <use href="./images/icons.svg#icon-star"></use>
+                      </svg>
+                      <svg width="16" height="16">
+                        <use href="./images/icons.svg#icon-star"></use>
+                      </svg>
+                      <svg width="16" height="16">
+                        <use href="./images/icons.svg#icon-star"></use>
+                      </svg>
+                    </div>
+                  </div>
+
+                  <h3 class="product-card-title">
+                    Dry food for dogs of average breeds Savory 3 kg (turkey and
+                    lamb)
+                  </h3>
+                  <div class="product-card-prices">
+                    <span class="product-card-price">136.00$</span>
+                    <s class="product-card-old-price">320.43$</s>
+                  </div>
+                  <button>buy</button>
+                </article>
+              </li>
+              <li>
+                <article>
+                  <a href="">
+                    <img
+                      class="product-card"
+                      src="./images/product-3.png"
+                      alt="Сухий корм для собак кролик і качка"
+                  /></a>
+
+                  <div class="product-card-meta">
+                    <p class="product-card-code">Vendor code: 00027</p>
+
+                    <div class="product-card-rating">
+                      <svg width="16" height="16">
+                        <use href="./images/icons.svg#icon-star"></use>
+                      </svg>
+                      <svg width="16" height="16">
+                        <use href="./images/icons.svg#icon-star"></use>
+                      </svg>
+                      <svg width="16" height="16">
+                        <use href="./images/icons.svg#icon-star"></use>
+                      </svg>
+                      <svg width="16" height="16">
+                        <use href="./images/icons.svg#icon-star"></use>
+                      </svg>
+                      <svg width="16" height="16">
+                        <use href="./images/icons.svg#icon-star"></use>
+                      </svg>
+                    </div>
+                  </div>
+
+                  <h3 class="product-card-title">
+                    Dry food for dogs of all breeds Savory 3 kg (rabbit and
+                    duck)
+                  </h3>
+                  <div class="product-card-prices">
+                    <span class="product-card-price">136.00$</span>
+                    <s class="product-card-old-price">320.43$</s>
+                  </div>
+                  <button>buy</button>
+                </article>
+              </li>
+              <li>
+                <article>
+                  <a href=""
+                    ><img
+                      class="product-card"
+                      src="./images/product-3.png"
+                      alt="Сухий корм для собак індичка та ягнятина"
+                  /></a>
+
+                  <div class="product-card-meta">
+                    <p class="product-card-code">Vendor code: 00028</p>
+
+                    <div class="product-card-rating">
+                      <svg width="16" height="16">
+                        <use href="./images/icons.svg#icon-star"></use>
+                      </svg>
+                      <svg width="16" height="16">
+                        <use href="./images/icons.svg#icon-star"></use>
+                      </svg>
+                      <svg width="16" height="16">
+                        <use href="./images/icons.svg#icon-star"></use>
+                      </svg>
+                      <svg width="16" height="16">
+                        <use href="./images/icons.svg#icon-star"></use>
+                      </svg>
+                      <svg width="16" height="16">
+                        <use href="./images/icons.svg#icon-star"></use>
+                      </svg>
+                    </div>
+                  </div>
+
+                  <h3 class="product-card-title">
+                    Dry food for dogs of all breeds Savory 5 kg (rabbit and
+                    duck)
+                  </h3>
+                  <div class="product-card-prices">
+                    <span class="product-card-price">346.00$</span>
+                    <s class="product-card-old-price">450.43$</s>
+                  </div>
+                  <button>buy</button>
+                </article>
+              </li>
+            </ul>
+          </div>
         </section>
       </div>
       <!-- Пагінація -->
