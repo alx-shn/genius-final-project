@@ -28,6 +28,23 @@
   font-weight: 600;
   src: url("../fonts/roboto-v51-latin-600.woff2") format("woff2");
 }
+
+@font-face {
+  font-display: swap;
+  font-family: "Roboto";
+  font-style: normal;
+  font-weight: 500;
+  src: url("../fonts/roboto-v51-latin-500.woff2") format("woff2");
+}
+
+@font-face {
+  font-display: swap;
+  font-family: "Roboto";
+  font-style: normal;
+  font-weight: 700;
+  src: url("../fonts/roboto-v51-latin-700.woff2") format("woff2");
+}
+
 /* Змінні */
 
 :root {
@@ -91,18 +108,27 @@ a {
   display: inline-block;
 }
 
-button,
-.btn {
+/* buttons */
+.button {
+  display: block;
+  font-family: "Roboto", sans-serif;
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 1;
+  color: var(--primary-white);
+  background-color: var(--primary-orange);
+  border: 1px solid var(--primary-orange);
+  border-radius: 8px;
+  padding: 16px 32px;
   cursor: pointer;
 }
 
-/* buttons */
-.button {
-  color: var(--primary-white);
-  background-color: var(--primary-orange);
-  border: 2px solid var(--primary-orange);
-  border-radius: 8px;
-  padding: 16px 32px;
+.button-small {
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 1;
+  padding: 8px 24px;
+  border-radius: 4px;
 }
 
 .button:hover {
@@ -427,15 +453,17 @@ button,
 .contact-form {
   display: flex;
   flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  margin: 0 auto;
   width: 100%;
   max-width: 600px;
-  margin: 0 auto;
-  gap: 24px;
 }
 
 .contact-fields {
   position: relative;
   fill: var(--primary-orange);
+  width: 100%;
 }
 
 .contact-input {
@@ -526,9 +554,8 @@ button,
 .footer-fields {
   display: flex;
   flex-direction: column;
+  align-items: center;
   gap: 16px;
-  flex-basis: 320px;
-  margin: 0 auto;
   fill: var(--primary-orange);
 }
 
@@ -544,6 +571,7 @@ button,
 
 .footer-field {
   position: relative;
+  width: 100%;
 }
 
 .footer-icon {
@@ -568,7 +596,13 @@ button,
 .hero-section-shop {
   display: flex;
   justify-content: space-between;
-  padding-top: 72px;
+  padding: 72px 0;
+}
+
+.hero-title-shop {
+  font-size: 56px;
+  line-height: 1;
+  color: var(--primary-orange);
 }
 
 .shop-wrapper {
@@ -584,7 +618,7 @@ button,
   color: var(--primary-orange);
 }
 
-.sorting-btn {
+.sorting-button {
   padding: 8px;
   border-top: 1px solid var(--secondary-gray);
   border-right: 1px solid var(--secondary-gray);
@@ -592,25 +626,19 @@ button,
   border-left: none;
 }
 
-.sorting-btn:first-child {
+.sorting-button:first-child {
   border-left: 1px solid var(--secondary-gray);
 }
 
-.sorting-btn:hover {
+.sorting-button:hover {
   background-color: var(--primary-orange);
   color: var(--primary-white);
-}
-
-.hero-title-shop {
-  font-size: 56px;
-  line-height: 1;
-  color: var(--primary-orange);
 }
 
 /* Catalog */
 
 .catalog-section {
-  padding-top: 72px;
+  padding-bottom: 32px;
 }
 
 .catalog-list {
@@ -673,4 +701,8 @@ button,
 .product-card-old-price {
   text-decoration: line-through;
   color: var(--secondary-gray);
+}
+
+.product-card-button {
+  margin: 0 auto;
 }
