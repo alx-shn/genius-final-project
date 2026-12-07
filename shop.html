@@ -51,11 +51,11 @@
             <p class="shop-sorting">Sorting:</p>
 
             <div class="shop-sorting-buttons">
-              <button class="sorting-btn">Popularity</button
-              ><button class="sorting-btn">Cheaper first</button
-              ><button class="sorting-btn">More expensive first</button
-              ><button class="sorting-btn">By name</button
-              ><button class="sorting-btn">New ones first</button>
+              <button class="sorting-button">Popularity</button
+              ><button class="sorting-button">Cheaper first</button
+              ><button class="sorting-button">More expensive first</button
+              ><button class="sorting-button">By name</button
+              ><button class="sorting-button">New ones first</button>
             </div>
           </div>
         </section>
@@ -66,10 +66,10 @@
             <h2 class="visually-hidden">Catalog</h2>
             <ul class="catalog-list">
               <li>
-                <article>
+                <article class="product-card">
                   <a href="">
                     <img
-                      class="product-card"
+                      class="product-photo"
                       src="./images/product-1.png"
                       alt="Сухий корм для собак індичка та ягнятина"
                   /></a>
@@ -104,14 +104,16 @@
                     <span class="product-card-price">136.00$</span>
                     <s class="product-card-old-price">320.43$</s>
                   </div>
-                  <button>buy</button>
+                  <button class="button product-card-button" type="button">
+                    buy
+                  </button>
                 </article>
               </li>
               <li>
-                <article>
+                <article class="product-card">
                   <a href=""
                     ><img
-                      class="product-card"
+                      class="product-photo"
                       src="./images/product-2.png"
                       alt="Сухий корм для собак ягнятина"
                   /></a>
@@ -146,14 +148,16 @@
                     <s class="product-card-old-price">320.43$</s>
                   </div>
 
-                  <button>buy</button>
+                  <button class="button product-card-button" type="button">
+                    buy
+                  </button>
                 </article>
               </li>
               <li>
-                <article>
+                <article class="product-card">
                   <a href="">
                     <img
-                      class="product-card"
+                      class="product-photo"
                       src="./images/product-3.png"
                       alt="Сухий корм для собак кролик і качка"
                   /></a>
@@ -188,14 +192,16 @@
                     <span class="product-card-price">136.00$</span>
                     <s class="product-card-old-price">320.43$</s>
                   </div>
-                  <button>buy</button>
+                  <button class="button product-card-button" type="button">
+                    buy
+                  </button>
                 </article>
               </li>
               <li>
-                <article>
+                <article class="product-card">
                   <a href=""
                     ><img
-                      class="product-card"
+                      class="product-photo"
                       src="./images/product-3.png"
                       alt="Сухий корм для собак індичка та ягнятина"
                   /></a>
@@ -230,14 +236,16 @@
                     <span class="product-card-price">346.00$</span>
                     <s class="product-card-old-price">450.43$</s>
                   </div>
-                  <button>buy</button>
+                  <button class="button product-card-button" type="button">
+                    buy
+                  </button>
                 </article>
               </li>
               <li>
-                <article>
+                <article class="product-card">
                   <a href=""
                     ><img
-                      class="product-card"
+                      class="product-photo"
                       src="./images/product-2.png"
                       alt="Сухий корм для собак ягнятина"
                   /></a>
@@ -272,14 +280,16 @@
                     <s class="product-card-old-price">320.43$</s>
                   </div>
 
-                  <button>buy</button>
+                  <button class="button product-card-button" type="button">
+                    buy
+                  </button>
                 </article>
               </li>
               <li>
-                <article>
+                <article class="product-card">
                   <a href="">
                     <img
-                      class="product-card"
+                      class="product-photo"
                       src="./images/product-1.png"
                       alt="Сухий корм для собак індичка та ягнятина"
                   /></a>
@@ -314,14 +324,16 @@
                     <span class="product-card-price">136.00$</span>
                     <s class="product-card-old-price">320.43$</s>
                   </div>
-                  <button>buy</button>
+                  <button class="button product-card-button" type="button">
+                    buy
+                  </button>
                 </article>
               </li>
               <li>
-                <article>
+                <article class="product-card">
                   <a href="">
                     <img
-                      class="product-card"
+                      class="product-photo"
                       src="./images/product-3.png"
                       alt="Сухий корм для собак кролик і качка"
                   /></a>
@@ -356,14 +368,16 @@
                     <span class="product-card-price">136.00$</span>
                     <s class="product-card-old-price">320.43$</s>
                   </div>
-                  <button>buy</button>
+                  <button class="button product-card-button" type="button">
+                    buy
+                  </button>
                 </article>
               </li>
               <li>
-                <article>
+                <article class="product-card">
                   <a href=""
                     ><img
-                      class="product-card"
+                      class="product-photo"
                       src="./images/product-3.png"
                       alt="Сухий корм для собак індичка та ягнятина"
                   /></a>
@@ -398,14 +412,16 @@
                     <span class="product-card-price">346.00$</span>
                     <s class="product-card-old-price">450.43$</s>
                   </div>
-                  <button>buy</button>
+                  <button class="button product-card-button" type="button">
+                    buy
+                  </button>
                 </article>
               </li>
             </ul>
           </div>
+          <!-- Пагінація 123214 -->
         </section>
       </div>
-      <!-- Пагінація -->
     </main>
     <footer>
       <div class="container">
@@ -474,7 +490,9 @@
                   required
                 />
               </div>
-              <button class="button" type="submit">Contact us</button>
+              <button class="button button-small" type="submit">
+                Contact us
+              </button>
               <div class="checkbox-wrapper">
                 <input
                   class="input-checkbox visually-hidden"

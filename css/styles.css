@@ -84,6 +84,10 @@ h6 {
   font-family: "Rowdies", sans-serif;
 }
 
+button {
+  cursor: pointer;
+}
+
 ul {
   list-style-type: none;
 }
@@ -120,7 +124,6 @@ a {
   border: 1px solid var(--primary-orange);
   border-radius: 8px;
   padding: 16px 32px;
-  cursor: pointer;
 }
 
 .button-small {
@@ -647,8 +650,19 @@ a {
   grid-gap: 40px 32px;
 }
 
-.product-card {
+
+.product-photo {
   padding: 14px 75px;
+}
+
+.product-card {
+  transition-duration: 0.3s;
+  min-height: 512px;
+}
+
+.product-card:hover {
+  box-shadow: 0 8px 16px rgba(24, 24, 23, 0.08);
+  border-radius: 8px;
 }
 
 .product-card-rating {
