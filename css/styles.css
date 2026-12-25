@@ -501,6 +501,12 @@ a {
   border: 1.5px solid var(--primary-orange);
   background-color: transparent;
   width: 100%;
+  transition: 0.3s;
+}
+
+.contact-input:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 1.5px var(--primary-orange);
 }
 
 .contact-icon {
